@@ -1,14 +1,14 @@
 {
   "hash_version": 2,
-  "escaneos": 44,
-  "last_run": "2026-12-16 09:31",
-  "prev_run": "2026-12-14 09:34",
+  "escaneos": 45,
+  "last_run": "2026-12-18 09:35",
+  "prev_run": "2026-12-16 09:31",
   "last_kpis": {
     "activas": 128,
-    "nuevas": 8,
-    "eliminadas": 5,
+    "nuevas": 0,
+    "eliminadas": 0,
     "cambios": 0,
-    "escaneos": 44
+    "escaneos": 45
   },
   "offers": {
     "plan_arsenal_una-escapada-al-mar-makani": {
@@ -1032,7 +1032,7 @@
       "c_sub": "",
       "c_desc": "Incluye: ADULTOS desde 13 años $120.000 incluye imp.\nUso de Piscina y zonas húmedas (sauna y turco).\nBebida de Bienvenida: Tinto de Verano.\nPicada + Bebida (Gaseosa o Cerveza). NIÑOS de 5 A 12 Años $90.000 incluye imp.\nUso de Piscina y zonas húmedas (sauna y turco).\nVaso de Helado.\nHamburguesa + papas a la francesa + gaseosa. Previa reserva\n*Sujeto a disponibilidad.\n*Horario: 10:30 am a 6:00 pm.\n*Presentar documento de identidad de todas las personas a ingresar incluyendo niños.\n*No se permite el ingreso de alimentos y bebidas.\n*Tarifa especial en servicio de parqueadero.",
       "c_disc": null,
-      "estado": "nueva",
+      "estado": "vigente",
       "fecha_alta": "2026-12-16 09:31",
       "cambios": [],
       "fecha_cambio": ""
@@ -1050,7 +1050,7 @@
       "c_sub": "",
       "c_desc": "Incluye:\nAlojamiento para dos en habitación superior.\nLencería especial y decoración romántica.\nCóctel de bienvenida.\nTabla de quesos, botella de vino.\nCena en nuestro restaurante El Barcino.\nDesayuno a la habitación.\nAcceso a piscina y zonas húmedas.",
       "c_disc": null,
-      "estado": "nueva",
+      "estado": "vigente",
       "fecha_alta": "2026-12-16 09:31",
       "cambios": [],
       "fecha_cambio": ""
@@ -1068,7 +1068,7 @@
       "c_sub": "",
       "c_desc": "Incluye: - Alojamiento para dos en habitación estándar\n- Cóctel de bienvenida\n- Decoración especial con globos encapsulados, Letrero HBD y confeti\n- Torta para dos\n- Media botella de vino\n- Desayuno a la habitación\n- Acceso a piscina y zonas húmedas",
       "c_disc": null,
-      "estado": "nueva",
+      "estado": "vigente",
       "fecha_alta": "2026-12-16 09:31",
       "cambios": [],
       "fecha_cambio": ""
@@ -1086,7 +1086,7 @@
       "c_sub": "",
       "c_desc": "Incluye: · Alojamiento para dos en habitación superior con lencería y decoración especial.\n· Cóctel de bienvenida.\n· Cortesía gourmet y vino espumoso.\n· Desayuno a la habitación.\n· Batas y pantuflas.\n· Almuerzo en nuestro Restaurante El Barcino.\n· Acceso a piscina y zonas húmedas.",
       "c_disc": null,
-      "estado": "nueva",
+      "estado": "vigente",
       "fecha_alta": "2026-12-16 09:31",
       "cambios": [],
       "fecha_cambio": ""
@@ -1104,7 +1104,7 @@
       "c_sub": "",
       "c_desc": "Includes: · Accommodation for two in a King Superior room with special bedding\n· Welcome cocktail\n· Bathrobes and slippers\n· Romantic dinner at our El Barcino restaurant with dishes from our gourmet menu\n· In-room breakfast",
       "c_disc": null,
-      "estado": "nueva",
+      "estado": "vigente",
       "fecha_alta": "2026-12-16 09:31",
       "cambios": [],
       "fecha_cambio": ""
@@ -1752,7 +1752,7 @@
       "c_sub": "",
       "c_desc": "♥VIVE UN AMOR DE LEYENDA♥ Paquete incluye:\n- Alojamiento en habitación matrimonial con cama extra grande KING.\n- Cena para dos personas sugerencia del chef con una copa de vino.\n- Desayuno especial servido a la habitación.\n- Cóctel de bienvenida.\n- Fresas achocolatadas.\n- Decoración especial con pétalos de rosa.\nPeruanos, residentes y algunos no residentes están sujetos al 18% de IGV",
       "c_disc": null,
-      "estado": "nueva",
+      "estado": "vigente",
       "fecha_alta": "2026-12-16 09:31",
       "cambios": [],
       "fecha_cambio": ""
@@ -1770,7 +1770,7 @@
       "c_sub": "",
       "c_desc": "El camino es mas divertido si lo recorremos juntos. Incluye: · Una noche de alojamiento.\n· Espumante acompañado de fresas bañadas en chocolate\n· Especialidad del día (trufas/chocolates/ galletas/bombon)\n· Arreglo de flores o rosas\n· Velas (8 velas)\n· Desayuno buffet o desayuno \"JustMarried\" RoomService\n· Late checkout 5pm Peruanos y residentes están sujetas al 18% de IGV.",
       "c_disc": null,
-      "estado": "nueva",
+      "estado": "vigente",
       "fecha_alta": "2026-12-16 09:31",
       "cambios": [],
       "fecha_cambio": ""
@@ -2094,7 +2094,7 @@
       "c_sub": "",
       "c_desc": "Incluye: Chocolate caliente con marshmallows.\nCasita de jengibre para decorar con glaseado de colores. Valido hasta el el 27 de diciembre 20226.",
       "c_disc": null,
-      "estado": "nueva",
+      "estado": "vigente",
       "fecha_alta": "2026-12-16 09:31",
       "cambios": [],
       "fecha_cambio": ""
